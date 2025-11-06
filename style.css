@@ -1,0 +1,94 @@
+   /* Slider */
+   .slider-container {
+    width: 80%;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+  .slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+  .slide {
+    min-width: 100%;
+    position: relative;
+    color: white;
+  }
+  .slide img {
+    width: 100%;
+    vertical-align: middle;
+    filter: brightness(70%);
+  }
+  .caption {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 60%;
+  }
+  .caption h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  .caption p {
+    font-size: 16px;
+  }
+  .controls {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .controls button {
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+  }
+  .controls button:hover {
+    background-color: #555;
+  }
+
+  /* Carrossel */
+  .carousel-container {
+    width: 90%;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+  .carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 20px;
+  }
+  .card {
+    flex: 0 0 auto;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background: white;
+  }
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  .card-content {
+    padding: 15px;
+  }
+  .card-content h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+  .card-content p {
+    font-size: 14px;
+    color: #333;
+  }

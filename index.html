@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Slider de Lugares Turísticos</title>
+</head>
+<body>
+   <!-- Slider -->
+  <div class="slider-container">
+    <div class="slider" id="slider">
+      <div class="slide">
+        <img src="img/pariscidade.jpg" alt="Paris">
+        <div class="caption">
+          <h2>Paris, França</h2>
+          <p>Conhecida como a cidade do amor, Paris encanta com sua arquitetura elegante, museus renomados como o Louvre e a majestosa Torre Eiffel.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="img/romacidade.jpg" alt="Roma">
+        <div class="caption">
+          <h2>Roma, Itália</h2>
+          <p>Berço do Império Romano, Roma oferece uma rica história com o Coliseu, o Fórum Romano e a beleza renascentista da Cidade do Vaticano.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="img/templozen.jpg" alt="Quioto">
+        <div class="caption">
+          <h2>Quioto, Japão</h2>
+          <p>Antiga capital imperial, Quioto é famosa por seus templos zen, jardins tranquilos, cerimônias do chá e gueixas tradicionais.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="controls">
+    <button onclick="prevSlide()">Anterior</button>
+    <button onclick="nextSlide()">Próximo</button>
+  </div>
+
+  <!-- Carrossel -->
+  <div class="carousel-container">
+    <div class="carousel">
+      <div class="card">
+        <img src="img/museulouvre.jpg" alt="Paris">
+        <div class="card-content">
+          <h2>Paris, França</h2>
+          <p>Conhecida como a cidade do amor, Paris encanta com sua arquitetura elegante, museus renomados como o Louvre e a majestosa Torre Eiffel.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/coliseu.jpg" alt="Roma">
+        <div class="card-content">
+          <h2>Roma, Itália</h2>
+          <p>Berço do Império Romano, Roma oferece uma rica história com o Coliseu, o Fórum Romano e a beleza renascentista da Cidade do Vaticano.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/templozen.jpg" alt="Quioto">
+        <div class="card-content">
+          <h2>Quioto, Japão</h2>
+          <p>Antiga capital imperial, Quioto é famosa por seus templos zen, jardins tranquilos, cerimônias do chá e gueixas tradicionais.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/cidadedormenunca.jpg"Nova York">
+        <div class="card-content">
+          <h2>Nova York, EUA</h2>
+          <p>A cidade que nunca dorme. Nova York impressiona com seus arranha-céus, Central Park, Times Square e vida cultural vibrante.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="img/piramidesgize.jpg" alt="Cairo">
+        <div class="card-content">
+          <h2>Cairo, Egito</h2>
+          <p>Às margens do Nilo, o Cairo impressiona com as pirâmides de Gizé, a Esfinge e uma das histórias mais antigas do mundo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
